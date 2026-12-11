@@ -1,42 +1,39 @@
-"""Exemplo independente de fundamentos de Python."""
+"""Aula 09: operadores aritméticos e comparação do resto da divisão."""
 
 
 def main():
-    # Operadores aritméticos
+    primeiro_numero = 20
+    segundo_numero = 20
 
-    numero1 = 20
-    numero2 = 20
+    soma = primeiro_numero + segundo_numero
+    diferenca = primeiro_numero - segundo_numero
+    produto = primeiro_numero * segundo_numero
+    quociente = primeiro_numero / segundo_numero
+    quociente_inteiro = primeiro_numero // segundo_numero
+    resto = primeiro_numero % segundo_numero
+    potencia = primeiro_numero ** segundo_numero
 
-    primeira = numero1 + numero2 # soma
-    segunda = numero1 - numero2 # subtração
-    terceira = numero1 * numero2 # multiplicação
-    quarta = numero1 / numero2 # divisão
-    quinta = numero1 // numero2 # divisão inteira
-    sexta = numero1 % numero2 # resto da divisão
-    setima = numero1 ** numero2 # exponenciação
+    print(soma)
+    print(diferenca)
+    print(produto)
+    print(quociente)
+    print(quociente_inteiro)
+    print(resto)
+    print(potencia)
 
-    print(primeira) # soma
-    print(segunda) # subtração
-    print(terceira) # multiplicação
-    print(quarta) # divisão
-    print(quinta) # divisão inteira
-    print(sexta) # resto da divisão
-    print(setima) # exponenciação
-    print(10 % 8 == 0) # isso é falso , pois o resto da divisão de 10 por 8 é 2 e não 0
-    print(10 % 5 == 0) # isso é verdadeiro , pois o resto da
+    # Se o resto for zero, a divisão é exata.
+    print(10 % 8 == 0)
+    print(10 % 5 == 0)
 
+    valor_joao = 10
+    valor_maria = 40
 
-
-
-    joao_tem = 10
-    maria_tem = 40
-
-    print("A soma do valor dos dois é de: " + str(joao_tem + maria_tem)) # soma
-    print("A subtração do valor dos dois é de: " + str(joao_tem - maria_tem)) # subtração
-    print("A multiplicação do valor dos dois é de: " + str(joao_tem * maria_tem)) # multiplicação
-    print("A divisão do valor dos dois é de: " + str(joao_tem / maria_tem)) # divisão
-    print("A divisão inteira do valor dos dois é de: " + str(joao_tem // maria_tem)) # divisão inteira
-    print("O resto da divisão do valor dos dois é de: " + str(joao_tem % maria_tem)) # resto da divisão
+    print("A soma do valor dos dois é de: " + str(valor_joao + valor_maria))
+    print("A subtração do valor dos dois é de: " + str(valor_joao - valor_maria))
+    print("A multiplicação do valor dos dois é de: " + str(valor_joao * valor_maria))
+    print("A divisão do valor dos dois é de: " + str(valor_joao / valor_maria))
+    print("A divisão inteira do valor dos dois é de: " + str(valor_joao // valor_maria))
+    print("O resto da divisão do valor dos dois é de: " + str(valor_joao % valor_maria))
 
 
 if __name__ == "__main__":
