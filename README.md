@@ -21,7 +21,7 @@ Trilha de 33 aulas independentes, organizada em seis temas. O projeto reúne exe
 
 ## Como executar
 
-Instale Python 3 e Git. Não há dependências externas.
+Instale Python 3 e Git. Não há dependências externas. A CI verifica Python 3.12 e 3.14.
 
 ```bash
 git clone https://github.com/Demetrios10/Fundamentos-Python.git
@@ -42,6 +42,8 @@ python -m unittest discover -s tests -v
 ```
 
 A [revisão de 16/11/2026](evidencias/REVISAO-2026-11-16.md) confirmou **nove testes aprovados**, incluindo execução das 33 aulas com entradas de exemplo e importação sem efeitos colaterais. Outras verificações cobrem entradas inválidas e resultados conhecidos. Isso não representa cobertura de todas as combinações de entrada.
+
+A [CI de 11/12/2026 (PR #4)](https://github.com/Demetrios10/Fundamentos-Python/actions/runs/48865143218) aprovou **12 testes** em cada versão da matriz (Python 3.12 e 3.14), após a revisão dos exercícios de operadores e radar. Esse é um resultado histórico verificável; consulte as [execuções atuais](https://github.com/Demetrios10/Fundamentos-Python/actions/workflows/tests.yml) para acompanhar alterações posteriores.
 
 | Recurso | Finalidade |
 |---|---|
