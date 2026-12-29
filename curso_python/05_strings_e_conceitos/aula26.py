@@ -1,7 +1,7 @@
 """Aula 26: tratar somente o erro esperado de conversão."""
 
 
-def main():
+def main() -> None:
     texto = input("Digite um número: ").strip().replace(",", ".")
     try:
         numero = float(texto)

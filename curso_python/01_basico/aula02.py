@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # função print e seus parametros
 
     print(23,44,55)

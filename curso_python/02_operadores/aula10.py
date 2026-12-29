@@ -1,9 +1,8 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # concatenação e repetição com operadores aritméticos
-
 
     # isso é uma concatenação de strings , onde o operador + é utilizado para juntar as strings
     concatenação = "D" + "e" + "m" + "e" + "t" + "r" + "i" + "o" + "s"

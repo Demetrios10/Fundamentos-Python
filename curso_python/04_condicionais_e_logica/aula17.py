@@ -1,13 +1,13 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # debugger
     # serve para verificação do código linha por linha
 
     nome = input('DIGITE SEU NOME: ').strip()
 
-    if nome == '':
+    if not nome:
         print('Nenhum nome digitado')
     elif nome == 'Demetrios':
         print('Esse nome esta correto!!')

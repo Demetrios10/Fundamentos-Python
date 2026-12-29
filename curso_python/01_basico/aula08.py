@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # exercicio de variaveis , declaracão e atribuição de variaveis
 
     nome = "Demetrios"

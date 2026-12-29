@@ -1,7 +1,7 @@
 """Aula 32: operadores de atribuição composta."""
 
 
-def main():
+def main() -> None:
     contador = 10
     contador += 2
     print(contador)  # 12

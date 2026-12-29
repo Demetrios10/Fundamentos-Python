@@ -5,7 +5,7 @@ em todas as implementações de Python.
 """
 
 
-def main():
+def main() -> None:
     primeira_lista = [1, 2]
     segunda_lista = [1, 2]
     mesma_lista = primeira_lista

@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # Tipo booleano
 
     print(True) # tipo booleano verdadeiro

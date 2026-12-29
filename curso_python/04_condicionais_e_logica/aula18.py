@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # Opredaores de Comparação (relacionais)
 
     '''
@@ -13,14 +13,12 @@ def main():
     != diferente
     '''
 
-
     print(2 > 10)
     print(10 < 200)
     print(1000 >= 1000)
     print(200 <= 20)
     print(10 == 10)
     print("Demetrios" != 'Deltas')
-
 
     print('Deltas' == 'Deltassss')
     print('nome' != 'Nomes')

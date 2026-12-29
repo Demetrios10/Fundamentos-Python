@@ -1,7 +1,7 @@
 """Aula 29: flags e None."""
 
 
-def main():
+def main() -> None:
     resultado = None
     processar = True
     if processar:

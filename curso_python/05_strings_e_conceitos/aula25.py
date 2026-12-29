@@ -1,13 +1,11 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # indices em python
-
 
     nome = 'Demetrios'
     print(nome[3])
-
 
     sobrenome = 'Alves da silva'
     print(sobrenome[4])

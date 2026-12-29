@@ -15,7 +15,7 @@ def avaliar_velocidade(velocidade, posicao_carro):
     return "Dentro do limite no ponto de medição."
 
 
-def main():
+def main() -> None:
     velocidade = 200
     posicao_carro = 200
     print(avaliar_velocidade(velocidade, posicao_carro))
