@@ -1,7 +1,7 @@
 """Aula 09: operadores aritméticos e comparação do resto da divisão."""
 
 
-def main():
+def main() -> None:
     primeiro_numero = 20
     segundo_numero = 20
 

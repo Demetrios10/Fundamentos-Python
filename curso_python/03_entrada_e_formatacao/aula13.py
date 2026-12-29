@@ -1,7 +1,7 @@
 """Aula 13: comparar str.format com f-strings; dados fictícios."""
 
 
-def main():
+def main() -> None:
     nome = "Pessoa"
     sobrenome = "Exemplo"
     cidade = "São Paulo"

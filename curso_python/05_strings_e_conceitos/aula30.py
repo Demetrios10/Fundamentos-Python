@@ -1,7 +1,7 @@
 """Aula 30: métodos de strings retornam novos valores."""
 
 
-def main():
+def main() -> None:
     texto = "demetrios"
     print(texto.capitalize())
     print(texto.count("e"))

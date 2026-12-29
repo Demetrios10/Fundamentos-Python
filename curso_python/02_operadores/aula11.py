@@ -5,7 +5,7 @@ Esses operadores precedem + e -.
 """
 
 
-def main():
+def main() -> None:
     print(10 + 20 * 30)  # 610
     print((10 + 20) * 30)  # 900
     print(10 + 20 * 30 - 40)  # 570

@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # aula sobre while
 
     contador = 0

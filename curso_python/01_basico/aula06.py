@@ -1,7 +1,7 @@
 """Aula 06: conversão explícita de tipos."""
 
 
-def main():
+def main() -> None:
     print(10 + 10.0)  # int + float produz float
     print("D" + str(10))  # A conversão permite concatenar texto e número.
     inteiro = int("1")

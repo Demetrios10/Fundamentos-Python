@@ -1,11 +1,10 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # variaveis
     # variaveis são usadas para armazenar valores e podem
     # ser usadas para realizar operações matematicas ou para exibir informações na tela
-
 
     nome_completo = "Demetrios Alves Da Silva"
     print(nome_completo)

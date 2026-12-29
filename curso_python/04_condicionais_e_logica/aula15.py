@@ -1,7 +1,7 @@
 """Aula 15: if, elif e else com entrada normalizada."""
 
 
-def main():
+def main() -> None:
     entrada = input("Digite sim ou não: ").strip().casefold()
     if entrada in ("sim", "s"):
         print("Você digitou Sim")

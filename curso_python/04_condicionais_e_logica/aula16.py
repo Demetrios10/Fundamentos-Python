@@ -1,9 +1,8 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # if , else , elif
-
 
     numero = 3
 

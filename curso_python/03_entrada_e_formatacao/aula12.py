@@ -8,7 +8,7 @@ def calcular_imc(peso, altura):
     return peso / altura ** 2
 
 
-def main():
+def main() -> None:
     nome = input("Digite o nome: ").strip()
     try:
         altura = float(input("Altura em metros: ").replace(",", "."))

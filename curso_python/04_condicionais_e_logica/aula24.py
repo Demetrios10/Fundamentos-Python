@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     nome = input('Digite seu nome: ')
     sobrenome = input('Digite seu sobrenome: ')
 

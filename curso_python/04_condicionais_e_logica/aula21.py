@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # Operador Logico = Not = Não
 
     senha = input('Digite a senha: ')

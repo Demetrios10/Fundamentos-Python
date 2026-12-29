@@ -1,7 +1,7 @@
 """Exemplo independente de fundamentos de Python."""
 
 
-def main():
+def main() -> None:
     # Tipos int e float
 
     print(11) # tipo inteiro positivo
